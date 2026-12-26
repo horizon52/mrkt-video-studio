@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="description" content="Local editing, optional caption suggestions, export and experimental TikTok integration limitations.">
+ <meta name="theme-color" content="#101115">
+ <title>Features | MRKT Video Studio</title>
+ <link rel="icon" type="image/png" href="./assets/mark.png">
+ <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="shell head">
+ <a class="brand" href="./index.html" aria-label="MRKT Video Studio home"><img src="./assets/mark.png" width="42" height="42" alt=""><span>MRKT <span class="subbrand">VIDEO STUDIO</span><small>INDEPENDENT DESKTOP PROJECT</small></span></a>
+ <nav aria-label="Main navigation"><a href="./index.html">Home</a><a href="./features.html" aria-current="page">Features</a><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./contact.html">Contact</a></nav>
+</div></header>
+<main id="main" class="shell"><div class="page-intro"><p class="eyebrow">Product documentation</p><h1>The editing workflow</h1><p class="lede">What the current desktop source does, what requires review, and what is not yet available for production use.</p></div>
+<section class="section workflow"><article><div class="step-icon">F</div><div><h2>Local source and banner assets</h2><p>The reviewed editor accepts a local video or folder and reads banner files from local storage. Only select files you own or are authorized to edit, use commercially and share. The editor does not independently verify rights or verify that banner files are approved by an advertising program.</p></div></article>
+<article><div class="step-icon">E</div><div><h2>Plan, edit and export</h2><p>A dry-run option prints the planned insertions without rendering. The editor calculates insertion points, freezes the source picture during an insertion, composites a local banner, includes its audio, and combines the resulting segments with FFmpeg. It writes a local MP4. Review the rendered timing, audio, visual layout and program rules yourself; automated compliance is not guaranteed.</p></div></article>
+<article><div class="step-icon">A</div><div><h2>Optional caption assistance</h2><p>If you configure a Google Gemini API key, the posting utility extracts six reduced-size JPEG still frames from an output video and sends them with a fixed prompt to Gemini to suggest captions. Without a Gemini key it uses a local fallback caption. The caption text files can be edited locally before use.</p><a href="./privacy.html">Details of data processing</a></div></article>
+<article><div class="step-icon">R</div><div><h2>Review before sharing</h2><p>Local export does not mean permission to distribute. Confirm the source rights, any advertising disclosures, and the current platform and promotion rules. For branded local edits, use only a distribution method allowed by those rules.</p></div></article>
+</section>
+<section class="section boundary-panel"><p class="eyebrow">TikTok API · experimental</p><h2>Not approved for production.</h2><p>The current source includes draft upload and an optional direct-post mode. The configured mode is draft, but no live authorization or upload has been verified; the callback setting is still a placeholder. The current utility has no per-file consent screen and is not a reviewed production integration. Do not use either posting mode on branded output.</p><div class="two"><article class="info-card"><h3>Local banner export</h3><p>Advertising and promotional overlays belong to the local workflow. TikTok's API sharing rules prohibit app-added promotional branding.</p></article><article class="info-card"><h3>Intended separate future workflow</h3><p>A distinct unbranded original-video draft upload, with explicit account authorization, preview and per-upload choice, may be considered only after the implementation and platform approval are verified. Direct Post is not part of that intended draft workflow.</p></article></div><p class="small-note">Read the current official <a href="https://developers.tiktok.com/docs/en/content-sharing-guidelines">TikTok Content Sharing Guidelines</a> and <a href="https://developers.tiktok.com/docs/en/app-review-guidelines">App Review Guidelines</a>.</p></section>
+</main>
+<footer class="footer"><div class="shell footer-grid"><div><span class="wordmark">MRKT VIDEO STUDIO</span><p>Independent pre-release project. Not affiliated with or approved by TikTok or MRKT. Trademarks belong to their respective owners.</p></div><nav aria-label="Footer navigation"><a href="./features.html">Features</a><a href="./terms.html">Terms</a><a href="./privacy.html">Privacy</a><a href="./contact.html">Contact</a></nav></div><div class="shell foot-bottom"><span>Project documentation · December 2026</span><a href="#main">Back to content</a></div></footer>
+</body></html>
